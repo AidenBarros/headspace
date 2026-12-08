@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>headspace</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            background: #111;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: monospace;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            width: 220px;
+        }
+
+        input, button {
+            box-sizing: border-box;
+            width: 100%;
+            padding: 12px;
+            background: #111;
+            border: 1px solid #555;
+            color: #ddd;
+            font-family: inherit;
+            font-size: 14px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #222;
+        }
+
+        input:focus {
+            outline: 1px solid #999;
+        }
+
+        #error {
+            color: #a44;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        #error:empty {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form id="login">
+        <input type="text" id="username" placeholder="username" aria-label="username" required>
+        <input type="password" id="password" placeholder="password" aria-label="password" required>
+        <button type="submit">enter</button>
+        <div id="error" role="alert"></div>
+    </form>
+
+    <script>
+        document.getElementById("login").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+
+            if (username === "AidenBarros" && password === "BF8Y247") {
+                window.location.href = "0732.html";
+            } else {
+                document.getElementById("error").textContent = "access denied.";
+            }
+        });
+    </script>
+
+</body>
+</html>

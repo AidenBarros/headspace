@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>headspace</title>
+
+    <style>
+        html {
+            background: #111;
+            color: #ddd;
+            font-family: monospace;
+        }
+
+        body {
+            margin: 0;
+            overflow-x: hidden;
+            overflow-y: scroll;
+        }
+
+        main {
+            position: relative;
+            width: 100%;
+            min-height: 300vh;
+        }
+
+
+#player {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    width: 240px;
+    background: #111;
+    border: 1px solid #444;
+    padding: 8px;
+    z-index: 1000;
+}
+
+.player-title {
+    font-size: 11px;
+    color: #999;
+    margin-bottom: 8px;
+}
+
+#player iframe {
+    display: block;
+    width: 100%;
+    height: 200px;
+    border: none;
+}
+
+    </style>
+</head>
+
+<body>
+
+
+<div id="player">
+
+    <iframe
+        src="https://www.youtube.com/embed/videoseries?list=PLEOFgfZsM77Pa6VhRhdLci-Bs2ptlWiYT"
+        title="Playlist"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen>
+    </iframe>
+</div>
+
+    
+<main id="journal">
+
+    <div style="
+        max-width: 500px;
+        margin-left: 15%;
+        margin-right: 10%;
+        padding-top: 120px;
+        font-size: 14px;
+        line-height: 1.7;
+        color: #b5b5b5;
+    ">
+        it was about time i had somewhere to put what's going on in my head, i have no one but myself anymore, 
+i need to talk, i don't want to fall back into my old habits and i don't want to talk to ais like they're therapists, 
+because they're not and i can't afford to pay for a therapist, i don't really know where i'm going, 
+i don't really know what i'm doing, but maybe it'll help to have a space of my own, where i can put everything.
+    </div>
+
+</main>
+
+
+</body>
+</html>
